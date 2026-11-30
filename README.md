@@ -44,6 +44,13 @@ Sales per record: mean **2,181**, median **1,794**, min 33, max 13,087, skewness
 5. **Outlier review:** box plots for visibility, sales and profit.
 6. **Scaling and encoding practice:** Standard, MinMax and Robust scaling, dummy / one-hot encoding, log transform of `Profit`.
 
+## Business Questions
+
+1. Which outlets and outlet types perform best and worst?
+2. Which product factors (price, weight, fat content, category, shelf visibility) are linked to higher sales?
+3. Is the data reliable enough for decisions, and what must be fixed?
+ 
+
 ##  Findings:
 ### 1. Outlet performance
 
@@ -139,6 +146,6 @@ Sales are driven mainly by **which outlet** sells an item and by **price**, not 
 ## Author
 
 **Your Name** · Aspiring Data Analyst
-[LinkedIn](https://www.linkedin.com/in/khushi-singh-4295b9426/) · [GitHub](#) · [Email](#)
+[LinkedIn](https://www.linkedin.com/in/khushi-singh-4295b9426/) · [GitHub](https://github.com/khushisinghggn2004-eng) · [Email](khushisinghggn2004@gmail.com)
 
 
