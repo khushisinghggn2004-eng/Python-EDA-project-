@@ -15,21 +15,24 @@ Total sales in the dataset: **18,591,125**.
 ##  Dataset:
 - File: `data/k_circle_sales.csv` (8,523 rows x 13 columns).
 
-##  Column  Meaning :
-- Item_Identifier` - Product ID. Prefix `FD` = food, `DR` = drinks, `NC` = non-consumable 
-- Item_Weight` - Product weight 
-- Item_Fat_Content` - Low Fat / Regular 
-- Item_Visibility` - Share of the store's display area given to the product 
-- Item_Type - Product category (16 categories) 
-- Item_MRP - Maximum retail price 
-- `Outlet_Identifier` - Store ID (10 stores) 
-- `Outlet_Establishment_Year` - 1985 to 2009 
-- Outlet_Size, Outlet_Location_Type - Small / Medium / High and Tier 1 / 2 / 3 
-- Outlet_Type - Grocery Store, Supermarket Type 1 / 2 / 3 
-- Item_Outlet_Sales - Target.Sales value of the item in that outlet (not units) 
-- Profit - Profit value (unit is not documented) 
+| Column | Meaning |
+|---|---|
+| `Item_Identifier` | Product ID. Prefix `FD` = food, `DR` = drinks, `NC` = non-consumable |
+| `Item_Weight` | Product weight |
+| `Item_Fat_Content` | Low Fat / Regular |
+| `Item_Visibility` | Share of the store's display area given to the product |
+| `Item_Type` | Product category (16 categories) |
+| `Item_MRP` | Maximum retail price |
+| `Outlet_Identifier` | Store ID (10 stores) |
+| `Outlet_Establishment_Year` | 1985 to 2009 |
+| `Outlet_Size`, `Outlet_Location_Type` | Small / Medium / High and Tier 1 / 2 / 3 |
+| `Outlet_Type` | Grocery Store, Supermarket Type 1 / 2 / 3 |
+| `Item_Outlet_Sales` | **Target.** Sales value of the item in that outlet (not units) |
+| `Profit` | Profit value (unit is not documented) |
 
 Sales per record: mean **2,181**, median **1,794**, min 33, max 13,087, skewness 1.18. The top 10% of records account for 26.9% of sales.
+
+---
 
  ##  What Was Done:
 
