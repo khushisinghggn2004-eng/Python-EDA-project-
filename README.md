@@ -1,7 +1,7 @@
 # Python-EDA-project-
 An exploratory data analysis (EDA) of **8,523 item-outlet sales records** across **10 outlets** and **1,559 products**. The project cleans a messy retail dataset, finds out what really drives `Item_Outlet_Sales`, and turns the results into business recommendations.
 
- ## Tools: Python , pandas , NumPy , Matplotlib , Seaborn ,Jupyter
+ ## Tools: Python , pandas , NumPy , Matplotlib , Seaborn ,Jupyter, scikit learn 
  ##  Finding  Evidence :
 ###  1. **One store sells far more than the rest.** OUT027 (Supermarket Type 3) | 18.6% of all sales from 11.0% of records. Average sales per record **3,694** vs **2,316** in Type 1 supermarkets.
 ###  2. **Two grocery stores barely sell** (OUT010, OUT019) | 12.7% of records but **2.0%** of sales. Average **340** per record, about 7x lower than Type 1 supermarkets. 
